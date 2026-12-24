@@ -29,3 +29,7 @@ Apoiar a tomada de decisão comercial respondendo a três perguntas principais:
 ## 📂 Como visualizar
 1. Baixe o arquivo `dashboard_olist.pbix`.
 2. Abra no **Power BI Desktop**.
+
+
+<img width="635" height="338" alt="Captura de tela 2026-12-21 111850" src="https://github.com/user-attachments/assets/71cb4b63-5531-436e-a2a6-71e376599334" />
+
